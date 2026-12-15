@@ -1,0 +1,8 @@
+node_modules
+dist
+evidence
+rendered_report
+*.docx
+*.py
+*.mjs
+.git

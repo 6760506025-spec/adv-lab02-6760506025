@@ -9,6 +9,10 @@
 - `npm test` รัน Vitest จำนวน 7 กรณี
 - `npm run build` สร้าง production build
 
+## Deploy บน Dokploy
+
+ใช้ Repository นี้ที่ branch `main`, Build Path `/`, Build Type `Dockerfile` และ Dockerfile Path `Dockerfile` จากนั้นตั้ง Domain ให้ส่งไปยัง Container Port `80` ภาพเว็บที่ Build แล้วเสิร์ฟด้วย Nginx และเปิดหน้า `/items` หรือ `/about` จาก URL โดยตรงได้
+
 ## Component hierarchy
 
 ```text
