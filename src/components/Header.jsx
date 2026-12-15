@@ -1,6 +1,7 @@
 import { NavLink } from 'react-router-dom'
 
 export default function Header() {
+  console.log('Header render')
   return (
     <header className="site-header">
       <div className="nav-wrap">

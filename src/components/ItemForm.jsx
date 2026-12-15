@@ -4,6 +4,7 @@ import { validateItem } from '../utils/validation'
 const initialValues = { title: '', category: '', owner: '', email: '' }
 
 export default function ItemForm({ onSubmit, loading }) {
+  console.log('ItemForm render')
   const { values, errors, handleChange, handleSubmit } = useForm(
     initialValues,
     validateItem,

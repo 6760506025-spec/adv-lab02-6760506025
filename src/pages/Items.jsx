@@ -3,6 +3,7 @@ import ProjectCard from '../components/ProjectCard'
 import { useAppContext } from '../context/AppContext'
 
 export default function Items() {
+  console.log('Items render')
   const { items, status, addItem, clearItems } = useAppContext()
   return (
     <section>
